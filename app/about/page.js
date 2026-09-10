@@ -2,8 +2,8 @@ import Link from 'next/link';
 import CTA from '../components/CTA';
 
 export const metadata = {
-  title: 'About Quantorule | IT Consulting & Software Development',
-  description: 'Learn about Quantorule\'s mission, team, and commitment to delivering excellence.',
+  title: 'About Quantorule | Technology Strategy & Delivery',
+  description: 'Discover how Quantorule partners with organizations to build reliable technology. Our mission, approach, and commitment to sustainable business solutions.',
 };
 
 export default function About() {
@@ -13,7 +13,7 @@ export default function About() {
       <section className="hero service-hero">
         <div className="page-width hero-content-service">
           <h1 style={{ fontSize: '48px', marginBottom: '24px' }}>About Quantorule</h1>
-          <p style={{ fontSize: '18px', maxWidth: '600px', color: '#60727d', lineHeight: '1.6' }}>Building reliable technology for growing businesses</p>
+          <p style={{ fontSize: '18px', maxWidth: '600px', color: '#60727d', lineHeight: '1.6' }}>Practical technology delivery for organizations navigating complexity, growth, and competitive pressure.</p>
         </div>
       </section>
 
@@ -23,28 +23,31 @@ export default function About() {
           <div style={{ maxWidth: '800px', marginBottom: '48px' }}>
             <h2 style={{ marginBottom: '24px' }}>Our Mission</h2>
             <p style={{ fontSize: '16px', color: '#60727d', lineHeight: '1.7', marginBottom: '16px' }}>
-              At Quantorule, we believe technology should make important work clearer, safer, and easier to operate. Our mission is to give medium-sized businesses the technical judgment and delivery support they need to improve systems without losing sight of the people who use them.
+              At Quantorule, we believe technology should enable better business outcomes—not create complexity or burden. Our mission is to partner with growing organizations to navigate technology challenges, make strategic decisions with confidence, and build systems that are secure, maintainable, and aligned with your operating model.
+            </p>
+            <p style={{ fontSize: '16px', color: '#60727d', lineHeight: '1.7', marginBottom: '16px' }}>
+              We combine deep technical expertise across software development, cloud infrastructure, data platforms, security, and operations with pragmatic business thinking. This means honest assessments, visible tradeoffs, realistic timelines, and solutions your team can operate independently after our engagement concludes.
             </p>
             <p style={{ fontSize: '16px', color: '#60727d', lineHeight: '1.7' }}>
-              We combine software delivery, infrastructure, data, and security experience with practical business thinking. That means honest recommendations, clear tradeoffs, and solutions that can be maintained after the project team has left.
+              Whether you're modernizing legacy systems, accelerating growth through new capabilities, responding to market pressure, or building the infrastructure for scale, we approach your challenges as partners committed to sustainable, long-term value.
             </p>
           </div>
 
           <div className="outcomes-grid" style={{ gridTemplateColumns: '1fr 1fr 1fr' }}>
             <div className="outcome">
-              <strong>Custom Solutions</strong>
-              <h3>Built for You</h3>
-              <p>We don't believe in one-size-fits-all. Every solution is tailored to your specific needs.</p>
+              <strong>Strategic Partnership</strong>
+              <h3>Long-term thinking</h3>
+              <p>We invest in understanding your industry, competitive landscape, and business strategy to inform technology decisions.</p>
             </div>
             <div className="outcome">
-              <strong>Strategic Thinking</strong>
-              <h3>Aligned with Goals</h3>
-              <p>Technology should drive your business forward, not just solve today's problems.</p>
+              <strong>Technical Rigor</strong>
+              <h3>Sustainable solutions</h3>
+              <p>We design systems for performance, security, scalability, and maintainability—not quick fixes or technical debt.</p>
             </div>
             <div className="outcome">
-              <strong>Reliable Delivery</strong>
-              <h3>On Time, On Budget</h3>
-              <p>We take pride in delivering quality work that meets commitments.</p>
+              <strong>Practical Delivery</strong>
+              <h3>Clear outcomes</h3>
+              <p>We deliver measurable results with visible progress, regular communication, and accountability throughout engagement.</p>
             </div>
           </div>
         </div>
@@ -53,31 +56,31 @@ export default function About() {
       {/* What We Value */}
       <section className="section section-light">
         <div className="page-width">
-          <h2 style={{ marginBottom: '48px' }}>What We Value</h2>
+          <h2 style={{ marginBottom: '48px' }}>Core Principles</h2>
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr 1fr', gap: '40px' }}>
             <div>
-              <h3 style={{ marginBottom: '16px' }}>Excellence</h3>
-              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We strive for the highest standards in every aspect of our work, from code quality to client communication.</p>
+              <h3 style={{ marginBottom: '16px' }}>Technical Excellence</h3>
+              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We deliver work that meets rigorous standards for code quality, architecture, security, and performance. Technical excellence isn't a nice-to-have—it's foundational.</p>
             </div>
             <div>
-              <h3 style={{ marginBottom: '16px' }}>Partnership</h3>
-              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We see our clients as partners, working together toward shared goals and mutual success.</p>
+              <h3 style={{ marginBottom: '16px' }}>Business Pragmatism</h3>
+              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We make technology decisions in context of your budget, timeline, and risk tolerance. Perfect solutions that can't be implemented aren't helpful.</p>
             </div>
             <div>
-              <h3 style={{ marginBottom: '16px' }}>Integrity</h3>
-              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We're honest about capabilities, timelines, and tradeoffs. Your trust is our most valuable asset.</p>
+              <h3 style={{ marginBottom: '16px' }}>Transparency & Trust</h3>
+              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We're candid about challenges, costs, tradeoffs, and timelines. Your confidence in our judgment is our most valuable asset.</p>
             </div>
             <div>
-              <h3 style={{ marginBottom: '16px' }}>Innovation</h3>
-              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We stay current with technology trends and continuously improve our capabilities and processes.</p>
+              <h3 style={{ marginBottom: '16px' }}>Strategic Thinking</h3>
+              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We connect technology decisions to your business strategy, competitive positioning, and long-term growth plans.</p>
             </div>
             <div>
-              <h3 style={{ marginBottom: '16px' }}>Collaboration</h3>
-              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We believe in open communication, regular feedback, and working closely with your team.</p>
+              <h3 style={{ marginBottom: '16px' }}>Partnership Approach</h3>
+              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We work closely with your leadership and teams as collaborators, not external vendors. Your success is our success.</p>
             </div>
             <div>
-              <h3 style={{ marginBottom: '16px' }}>Results</h3>
-              <p style={{ color: '#60727d', lineHeight: '1.6' }}>Ultimately, we're focused on delivering measurable value that improves your business.</p>
+              <h3 style={{ marginBottom: '16px' }}>Sustainable Results</h3>
+              <p style={{ color: '#60727d', lineHeight: '1.6' }}>We design for long-term value. Our work should improve your organization's capability to evolve technology independently.</p>
             </div>
           </div>
         </div>
@@ -86,27 +89,27 @@ export default function About() {
       {/* Working relationship */}
       <section className="section">
         <div className="page-width">
-          <h2 style={{ marginBottom: '32px' }}>What working with us looks like</h2>
+          <h2 style={{ marginBottom: '32px' }}>How Engagements Typically Progress</h2>
           <div className="process-grid">
             <div>
               <p className="process-number">01</p>
-              <h3>Useful discovery</h3>
-              <p>We document the current environment, the operating problem, and the decision that needs to be made.</p>
+              <h3>Discovery & Strategy</h3>
+              <p>We deeply understand your business, technology landscape, goals, and constraints. We develop a clear strategy and recommendations aligned with your objectives.</p>
             </div>
             <div>
               <p className="process-number">02</p>
-              <h3>Visible delivery</h3>
-              <p>Work is organized into reviewable steps so stakeholders can respond before small issues become expensive ones.</p>
+              <h3>Architecture & Planning</h3>
+              <p>We design the solution, detail technical approach, establish timelines and milestones, identify risks, and align stakeholders on the path forward.</p>
             </div>
             <div>
               <p className="process-number">03</p>
-              <h3>Operational handover</h3>
-              <p>Documentation, access decisions, runbooks, and training are part of delivery rather than an afterthought.</p>
+              <h3>Iterative Delivery</h3>
+              <p>Work progresses through reviewable phases. Teams test, validate, and provide feedback before we move forward. Quality and communication are continuous.</p>
             </div>
             <div>
               <p className="process-number">04</p>
-              <h3>Practical support</h3>
-              <p>After launch, we can stay involved through maintenance, improvements, and a technology backlog shaped with your team.</p>
+              <h3>Launch & Transition</h3>
+              <p>Deployment is carefully managed to minimize disruption. We provide training, comprehensive documentation, and close support through stabilization.</p>
             </div>
           </div>
         </div>

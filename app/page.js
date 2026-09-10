@@ -2,9 +2,9 @@ import Link from 'next/link';
 import CTA from './components/CTA';
 
 export const metadata = {
-  title: 'Quantorule | IT Consulting & Software Development',
+  title: 'Quantorule | IT Consulting & Custom Software Development',
   description:
-    'Business technology specialists. Custom software, cloud, data, and security solutions for growing organizations.',
+    'Transform complex technology challenges into reliable business solutions. Quantorule delivers strategic consulting, custom software, and managed operations for growing organizations.',
 };
 
 export default function Home() {
@@ -12,82 +12,82 @@ export default function Home() {
     {
       marker: '01',
       title: 'Custom Software Development',
-      description: 'Replace manual workarounds with maintainable systems designed around your teams, data, and operating model.',
-      detail: 'Discovery, architecture, delivery, and support',
+      description: 'Purpose-built systems that eliminate manual workarounds and align with your operating model. We architect maintainable solutions designed for your teams, data, and workflow complexity.',
+      detail: 'Strategy, architecture, implementation, and long-term support',
       href: '/services/software-development'
     },
     {
       marker: '02',
-      title: 'Web Applications',
-      description: 'Customer portals, internal tools, and operational software that work reliably across devices.',
-      detail: 'Interfaces, APIs, authentication, and integrations',
+      title: 'Web & Mobile Applications',
+      description: 'Responsive customer portals, operational dashboards, and secure internal tools. Engineered for reliability, performance, and seamless cross-platform experience.',
+      detail: 'UI/UX design, APIs, authentication, integrations, and deployment',
       href: '/services/software-development'
     },
     {
       marker: '03',
-      title: 'Cloud Migration',
-      description: 'Move workloads with a clear inventory, sensible sequencing, and controls for cost, access, and continuity.',
-      detail: 'Assessment, migration planning, implementation, and handover',
+      title: 'Cloud Migration & Infrastructure',
+      description: 'Strategic cloud transformation with minimal operational risk. We plan migration sequencing, establish cost controls, ensure business continuity, and optimize cloud architecture.',
+      detail: 'Assessment, planning, execution, optimization, and ongoing management',
       href: '/services/cloud-migration'
     },
     {
       marker: '04',
-      title: 'Data & Analytics',
-      description: 'Bring operational data together so leaders and teams can answer important questions without spreadsheet archaeology.',
-      detail: 'Data models, pipelines, reporting, and governance',
+      title: 'Data & Analytics Platforms',
+      description: 'Consolidate operational data into actionable intelligence. Build reliable data pipelines, governance frameworks, and analytics that enable better decision-making across your organization.',
+      detail: 'Data architecture, ETL pipelines, reporting, business intelligence, and governance',
       href: '/services/data-analytics'
     },
     {
       marker: '05',
-      title: 'Cyber Security',
-      description: 'Identify practical risks across applications, identities, infrastructure, and everyday working practices.',
-      detail: 'Risk assessment, controls, hardening, and response planning',
+      title: 'Cyber Security & Compliance',
+      description: 'Identify and mitigate risks across applications, infrastructure, identities, and user practices. Implement controls grounded in industry standards and your specific threat landscape.',
+      detail: 'Risk assessment, penetration testing, hardening, compliance frameworks, and response planning',
       href: '/services/cyber-security'
     },
     {
       marker: '06',
-      title: 'DevOps & Platform',
-      description: 'Give development teams repeatable environments and release processes that are easier to operate and audit.',
-      detail: 'CI/CD, infrastructure as code, observability, and runbooks',
+      title: 'DevOps & Delivery Platforms',
+      description: 'Enable engineering teams with repeatable, auditable deployment processes. Build observability, automation, and infrastructure-as-code practices that reduce operational friction.',
+      detail: 'CI/CD pipelines, infrastructure automation, monitoring, incident response, and runbooks',
       href: '/services/devops-platform'
     },
     {
       marker: '07',
-      title: 'Managed IT Services',
-      description: 'Keep core systems monitored, maintained, documented, and supported as your organization changes.',
-      detail: 'Monitoring, support, maintenance, and technology planning',
+      title: 'Managed IT Operations & Support',
+      description: 'Maintain operational excellence as your organization grows. Proactive monitoring, preventive maintenance, and strategic technology planning that ensures business continuity.',
+      detail: 'Monitoring, ticket management, patching, capacity planning, and strategic roadmaps',
       href: '/services/managed-it'
     },
     {
       marker: '08',
-      title: 'Automation & AI',
-      description: 'Reduce repetitive work with workflow automation grounded in your existing systems and processes.',
-      detail: 'Process mapping, integrations, approvals, and assisted workflows',
+      title: 'Workflow Automation & AI',
+      description: 'Eliminate manual, repetitive processes with intelligent automation. Automate approvals, data entry, and orchestration across your existing systems and tools.',
+      detail: 'Process analysis, RPA, workflow orchestration, AI-assisted operations, and change management',
       href: '/services/automation-ai'
     },
     {
       marker: '09',
-      title: 'Data Protection & Recovery',
-      description: 'Improve backup coverage and recovery readiness for the systems your business depends on.',
-      detail: 'Backup design, recovery testing, retention, and documentation',
+      title: 'Data Protection & Disaster Recovery',
+      description: 'Ensure recovery readiness for systems your business depends on. Design comprehensive backup strategies, validate recovery procedures, and document continuity plans.',
+      detail: 'Backup architecture, recovery testing, retention policies, and business continuity planning',
       href: '/services/cloud-infrastructure'
     },
     {
       marker: '10',
-      title: 'System Integration',
-      description: 'Connect business applications so information moves accurately between the places your teams work.',
-      detail: 'API design, data exchange, orchestration, and monitoring',
+      title: 'System Integration & APIs',
+      description: 'Connect disparate business applications so data flows accurately and timely across your organization. Design scalable integration patterns that grow with your needs.',
+      detail: 'API design, middleware implementation, data orchestration, and monitoring',
       href: '/services/software-development'
     },
   ];
 
   const industries = [
-    { name: 'Professional Services', description: 'Project delivery, time capture, billing, client portals, and document-heavy workflows.' },
-    { name: 'Logistics', description: 'Dispatch, inventory, fleet visibility, supplier coordination, and exception handling.' },
-    { name: 'Healthcare Operations', description: 'Secure operational tools for scheduling, records, referrals, and reporting.' },
-    { name: 'Real Estate & Property', description: 'Leasing, maintenance, inspections, tenant communication, and portfolio reporting.' },
-    { name: 'Retail Operations', description: 'Inventory, orders, store operations, customer data, and connected reporting.' },
-    { name: 'Finance & Administration', description: 'Controls, approvals, reconciliation, reporting, and dependable internal systems.' }
+    { name: 'Professional Services', description: 'Project delivery, time tracking, billing systems, client portals, document management, and revenue recognition—connected and auditable.' },
+    { name: 'Logistics & Supply Chain', description: 'Dispatch optimization, inventory visibility, fleet tracking, supplier coordination, and exception management with real-time operational intelligence.' },
+    { name: 'Healthcare Operations', description: 'Secure scheduling, patient records, referral workflows, compliance reporting, and operational dashboards built for regulated environments.' },
+    { name: 'Real Estate & Property Management', description: 'Leasing workflows, maintenance tracking, inspections, tenant communication, portfolio analytics, and financial reporting.' },
+    { name: 'Retail & E-Commerce', description: 'Omnichannel operations, inventory synchronization, order management, customer data unification, and connected reporting across locations.' },
+    { name: 'Financial Services & Administration', description: 'Controls and approvals, reconciliation automation, audit trails, regulatory reporting, and dependable systems for sensitive operations.' }
   ];
 
   return (
@@ -95,9 +95,9 @@ export default function Home() {
       <section className="hero hero-home">
         <div className="page-width hero-content">
           <div className="hero-copy">
-            <p className="eyebrow">QUANTORULE / BUSINESS TECHNOLOGY</p>
-            <h1>Business technology specialists you can trust.</h1>
-            <p className="hero-text">Quantorule helps organisations make better technology decisions and build secure, dependable systems - from custom software and cloud migration to data platforms, automation, and managed operations.</p>
+            <p className="eyebrow">QUANTORULE / IT CONSULTING & TECHNOLOGY DELIVERY</p>
+            <h1>Transform complexity into reliable, dependable systems.</h1>
+            <p className="hero-text">Quantorule partners with growing organizations to navigate complex technology challenges and build systems that drive business results. We deliver strategic consulting, custom software, cloud transformation, and managed operations grounded in your industry and operating reality.</p>
             <div className="hero-actions">
               <Link className="button button-primary" href="/contact">Discuss a project</Link>
               <Link className="button button-outline" href="/services">Explore our services</Link>
@@ -160,8 +160,8 @@ export default function Home() {
       <section className="section section-light">
         <div className="page-width">
           <div className="company-section company-section-split">
-            <div><p className="section-kicker">THE QUANTORULE APPROACH</p><h2>A practical partner for important systems.</h2><p>Technology projects work better when the people, process, and platform are considered together. We take time to understand how your organization operates, then make the tradeoffs visible before work begins.</p><Link href="/about" className="text-link">Learn more about our company →</Link></div>
-            <div className="company-points"><div><strong>Start with context</strong><p>We map the current environment, constraints, risks, and decisions already in motion.</p></div><div><strong>Make progress visible</strong><p>Clear phases, regular working sessions, and useful documentation keep teams aligned.</p></div><div><strong>Leave teams stronger</strong><p>We build for maintainability and hand over the knowledge needed to run the work.</p></div></div>
+            <div><p className="section-kicker">THE QUANTORULE APPROACH</p><h2>Technology delivery grounded in your business reality.</h2><p>We believe systems should be designed around how your organization actually operates—not the other way around. Every engagement balances technical excellence with business pragmatism, treating your teams as partners and your long-term success as our mandate.</p><Link href="/about" className="text-link">Explore our values and methodology →</Link></div>
+            <div className="company-points"><div><strong>Deep discovery phase</strong><p>We invest time understanding your operating model, constraints, risks, and business priorities before recommending solutions.</p></div><div><strong>Visible, iterative delivery</strong><p>Structured phases with regular checkpoints, clear communication, and working software that teams can test and validate.</p></div><div><strong>Handoff and continuity</strong><p>We build for maintainability and transfer knowledge so your team can operate and evolve the system independently.</p></div></div>
           </div>
         </div>
       </section>

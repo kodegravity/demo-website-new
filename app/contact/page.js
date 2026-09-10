@@ -33,8 +33,8 @@ export default function Contact() {
       {/* Hero */}
       <section className="hero service-hero">
         <div className="page-width hero-content-service">
-          <h1 style={{ fontSize: '48px', marginBottom: '24px' }}>Get in Touch</h1>
-          <p style={{ fontSize: '18px', maxWidth: '600px', color: '#60727d', lineHeight: '1.6' }}>Tell us what is changing, what is getting in the way, or what you need your systems to do next.</p>
+          <h1 style={{ fontSize: '48px', marginBottom: '24px' }}>Let's Start a Conversation</h1>
+          <p style={{ fontSize: '18px', maxWidth: '600px', color: '#60727d', lineHeight: '1.6' }}>Tell us what's changing in your business, what technology challenges you're facing, or what outcomes you need to reach next. We'll respond with thoughtful questions and a clear path forward.</p>
         </div>
       </section>
 
@@ -44,8 +44,8 @@ export default function Contact() {
           <div style={{ display: 'grid', gridTemplateColumns: '1fr 1fr', gap: '80px', alignItems: 'start' }}>
             {/* Form */}
             <div>
-              <h2 style={{ marginBottom: '16px' }}>Start with the problem</h2>
-              <p style={{ color: '#60727d', lineHeight: '1.6', marginBottom: '28px' }}>A useful first conversation can start with a rough idea. Share the context you have and we will respond with the questions that help clarify the path forward.</p>
+              <h2 style={{ marginBottom: '16px' }}>Get in Touch</h2>
+              <p style={{ color: '#60727d', lineHeight: '1.6', marginBottom: '28px' }}>Share your situation, challenges, and goals. We'll ask clarifying questions and outline how we might help—or introduce you to partners better suited to your needs. There's no obligation, and valuable conversation is how good partnerships begin.</p>
               {submitted && (
                 <div style={{
                   padding: '16px',
@@ -55,7 +55,7 @@ export default function Contact() {
                   borderRadius: '4px',
                   color: '#2d6b62'
                 }}>
-                  <p style={{ margin: 0 }}>Thanks for reaching out! We'll get back to you soon.</p>
+                  <p style={{ margin: 0 }}><strong>Thank you for reaching out!</strong> We'll review your message and respond within 1-2 business days with next steps.</p>
                 </div>
               )}
               <form onSubmit={handleSubmit}>
@@ -131,6 +131,7 @@ export default function Contact() {
                     onChange={handleChange}
                     required
                     rows="6"
+                    placeholder="Describe your situation, technology challenge, or outcomes you're trying to reach..."
                     style={{
                       width: '100%',
                       padding: '12px',
@@ -155,7 +156,7 @@ export default function Contact() {
 
             {/* Contact Info */}
             <div>
-              <h2 style={{ marginBottom: '48px' }}>Contact Information</h2>
+              <h2 style={{ marginBottom: '48px' }}>Get in Touch</h2>
 
               <div style={{ marginBottom: '48px' }}>
                 <p style={{ fontSize: '14px', color: '#60727d', marginBottom: '8px', textTransform: 'uppercase', fontWeight: '700', letterSpacing: '.05em' }}>Email</p>
@@ -178,7 +179,7 @@ export default function Contact() {
 
               <div style={{ marginBottom: '48px' }}>
                 <p style={{ fontSize: '14px', color: '#60727d', marginBottom: '8px', textTransform: 'uppercase', fontWeight: '700', letterSpacing: '.05em' }}>Response Time</p>
-                <p style={{ fontSize: '16px', color: 'var(--ink)' }}>We typically respond to inquiries within 1-2 business days.</p>
+                <p style={{ fontSize: '16px', color: 'var(--ink)' }}>We respond to all inquiries within 1-2 business days.</p>
               </div>
 
               <div style={{ 
@@ -187,9 +188,9 @@ export default function Contact() {
                 borderRadius: '4px',
                 borderLeft: '3px solid var(--teal)'
               }}>
-                <h3 style={{ marginTop: 0, marginBottom: '12px' }}>Quick Response</h3>
+                <h3 style={{ marginTop: 0, marginBottom: '12px' }}>Help us serve you better</h3>
                 <p style={{ margin: 0, fontSize: '14px', color: '#60727d', lineHeight: '1.6' }}>
-                  For a direct introduction, email <a href="mailto:info@quantorule.com" style={{ color: 'var(--teal)', fontWeight: '600' }}>info@quantorule.com</a>. Include your timeline, current systems, and the outcome you are trying to reach.
+                  Include context about your timeline, current systems, and the business outcome you're trying to reach. This helps us respond with better questions and recommendations.
                 </p>
               </div>
             </div>

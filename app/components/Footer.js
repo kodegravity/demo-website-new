@@ -10,11 +10,11 @@ export default function Footer() {
               <img src="/favicon.jpg" alt="" className="brand-mark" />
               <span>Quantorule</span>
             </div>
-            <p className="footer-tagline">IT consulting and software development for growing businesses.</p>
+            <p className="footer-tagline">Technology strategy and delivery for growing organizations. Custom software, cloud transformation, data platforms, and managed operations.</p>
             <div className="footer-contact">
               <p><strong>Email:</strong> <a href="mailto:info@quantorule.com">info@quantorule.com</a></p>
               <p><strong>Phone:</strong> <a href="tel:+16477955623">+1 647 795 5623</a></p>
-              <p><strong>Address:</strong> 10 Four Seasons Pl, Etobicoke, ON M9B 6H7</p>
+              <p><strong>Based in:</strong> Toronto, ON Canada</p>
             </div>
           </div>
         </div>
@@ -22,10 +22,11 @@ export default function Footer() {
         <div>
           <p className="footer-label">Services</p>
           <ul className="footer-links">
+            <li><a href="/services#services">All Services</a></li>
             <li><Link href="/services/software-development">Software Development</Link></li>
             <li><Link href="/services/cloud-infrastructure">Cloud & Infrastructure</Link></li>
-            <li><Link href="/services/automation-ai">Automation & AI</Link></li>
-            <li><Link href="/services/staffing-talent">Staffing & Talent</Link></li>
+            <li><Link href="/services/data-analytics">Data & Analytics</Link></li>
+            <li><Link href="/services/cyber-security">Cyber Security</Link></li>
           </ul>
         </div>
 
@@ -33,18 +34,20 @@ export default function Footer() {
           <p className="footer-label">Company</p>
           <ul className="footer-links">
             <li><Link href="/">Home</Link></li>
-            <li><Link href="/about">About</Link></li>
+            <li><Link href="/about">About Us</Link></li>
             <li><Link href="/industries">Industries</Link></li>
+            <li><Link href="/how-we-work">How We Work</Link></li>
             <li><Link href="/contact">Contact</Link></li>
           </ul>
         </div>
 
         <div>
-          <p className="footer-label">Resources</p>
+          <p className="footer-label">Start a Conversation</p>
           <ul className="footer-links">
-            <li><Link href="/services">All Services</Link></li>
-            <li><a href="mailto:info@quantorule.com">Get in Touch</a></li>
-            <li><Link href="/contact">Start a Project</Link></li>
+            <li><Link href="/contact">Get in Touch</Link></li>
+            <li><a href="mailto:info@quantorule.com">Send Email</a></li>
+            <li><a href="tel:+16477955623">Call Us</a></li>
+            <li><Link href="/how-we-work">Learn Our Process</Link></li>
           </ul>
         </div>
       </div>
