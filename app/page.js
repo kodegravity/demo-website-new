@@ -105,11 +105,18 @@ export default function Home() {
           </div>
           <figure className="hero-visual">
             <img
-              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
-              alt="Modern technology consulting workplace"
+              src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1400&q=90"
+              alt="Modern enterprise architecture"
             />
             <figcaption>Strategy, engineering, and delivery aligned around your business.</figcaption>
           </figure>
+        </div>
+        <div className="hero-feature-strip page-width">
+          <div className="hero-feature-mark" aria-hidden="true">⌄⌄</div>
+          <Link href="/services/cloud-infrastructure">Cloud &amp; Infrastructure</Link>
+          <Link href="/services/software-development">Software Engineering</Link>
+          <Link href="/services/data-analytics">Data &amp; Analytics</Link>
+          <Link href="/services/automation-ai">AI &amp; Automation</Link>
         </div>
       </section>
 

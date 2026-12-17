@@ -47,6 +47,18 @@ export default function Navbar() {
 
   return (
     <nav className="navbar" aria-label="Main navigation">
+      <div className="nav-utility">
+        <div className="page-width nav-utility-content">
+          <div />
+          <div className="nav-utility-links">
+            <Link href="/careers">Careers</Link>
+            <span aria-hidden="true">•</span>
+            <Link href="/contact">Contact</Link>
+            <span aria-hidden="true">•</span>
+            <Link href="/about">About</Link>
+          </div>
+        </div>
+      </div>
       <div className="page-width navbar-content">
         <Link className="brand" href="/" aria-label="Quantorule home" onClick={closeMenus}>
           <img src="/favicon.jpg" alt="" className="brand-mark" />
