@@ -270,6 +270,32 @@ export default function Home() {
         </div>
       </section>
 
+      {/* Partners */}
+      <section className="section section-light" aria-labelledby="partners-heading">
+        <div className="page-width">
+          <div className="section-header section-header-split">
+            <div>
+              <p className="section-kicker">OUR PARTNERS</p>
+              <h2 id="partners-heading">Partnerships across the technology landscape.</h2>
+            </div>
+            <p>We work alongside established organizations across software, cloud, infrastructure, and industry technology.</p>
+          </div>
+
+          <div className="partners-list" aria-label="Partner companies">
+            <span>CGI</span>
+            <span>OpenText</span>
+            <span>Constellation Software</span>
+            <span>Shopify</span>
+            <span>Softchoice</span>
+            <span>Compugen</span>
+            <span>Long View Systems</span>
+            <span>D2L</span>
+            <span>Kinaxis</span>
+            <span>Descartes Systems</span>
+          </div>
+        </div>
+      </section>
+
       {/* CTA Section */}
       <CTA
         title="Ready to improve your technology?"

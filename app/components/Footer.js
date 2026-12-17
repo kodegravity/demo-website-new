@@ -13,7 +13,7 @@ export default function Footer() {
             <p className="footer-tagline">Technology strategy and delivery for growing organizations. Custom software, cloud transformation, data platforms, and managed operations.</p>
             <div className="footer-contact">
               <p><strong>Email:</strong> <a href="mailto:info@quantorule.com">info@quantorule.com</a></p>
-              <p><strong>Phone:</strong> <a href="tel:+16477955623">+1 647 795 5623</a></p>
+              <p><strong>Phone:</strong> <a href="tel:+16474954282">647-495-4282</a></p>
               <p><strong>Based in:</strong> Toronto, ON Canada</p>
             </div>
           </div>
@@ -47,7 +47,7 @@ export default function Footer() {
           <ul className="footer-links">
             <li><Link href="/contact">Get in Touch</Link></li>
             <li><a href="mailto:info@quantorule.com">Send Email</a></li>
-            <li><a href="tel:+16477955623">Call Us</a></li>
+            <li><a href="tel:+16474954282">Call Us</a></li>
             <li><Link href="/privacy">Privacy Policy</Link></li>
             <li><Link href="/terms">Terms and Conditions</Link></li>
           </ul>

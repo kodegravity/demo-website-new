@@ -1126,3 +1126,31 @@ input, textarea { background: white; }
 @media (max-width: 560px) {
   .page-width { width: calc(100% - 32px); }.hero-actions { align-items: stretch; flex-direction: column; }.hero-actions .button { width: 100%; }.footer-grid { grid-template-columns: 1fr; }.hero-visual img { height: 280px; }.hero-visual { min-height: 280px; }
 }
+
+/* Partner section */
+.partners-list {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  border-top: 1px solid var(--line);
+  border-left: 1px solid var(--line);
+}
+.partners-list span {
+  min-height: 92px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 18px;
+  border-right: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  background: #fff;
+  color: var(--ink);
+  font-size: 15px;
+  font-weight: 700;
+  text-align: center;
+}
+@media (max-width: 900px) {
+  .partners-list { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 560px) {
+  .partners-list { grid-template-columns: 1fr; }
+}
