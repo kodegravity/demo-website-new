@@ -82,12 +82,12 @@ export default function Home() {
   ];
 
   const industries = [
-    { name: 'Professional Services', description: 'Project delivery, time tracking, billing systems, client portals, document management, and revenue recognition—connected and auditable.' },
-    { name: 'Logistics & Supply Chain', description: 'Dispatch optimization, inventory visibility, fleet tracking, supplier coordination, and exception management with real-time operational intelligence.' },
-    { name: 'Healthcare Operations', description: 'Secure scheduling, patient records, referral workflows, compliance reporting, and operational dashboards built for regulated environments.' },
-    { name: 'Real Estate & Property Management', description: 'Leasing workflows, maintenance tracking, inspections, tenant communication, portfolio analytics, and financial reporting.' },
-    { name: 'Retail & E-Commerce', description: 'Omnichannel operations, inventory synchronization, order management, customer data unification, and connected reporting across locations.' },
-    { name: 'Financial Services & Administration', description: 'Controls and approvals, reconciliation automation, audit trails, regulatory reporting, and dependable systems for sensitive operations.' }
+    { name: 'Banking & Financial Services', description: 'Secure workflows, reconciliation, regulatory reporting, approval controls, audit trails, and dependable data integration.' },
+    { name: 'Automotive', description: 'Dealer and service operations, inventory visibility, connected customer workflows, and operational reporting.' },
+    { name: 'Telecommunications', description: 'Customer service systems, service provisioning, workflow integration, usage data, and operational dashboards.' },
+    { name: 'Retail & E-Commerce', description: 'Omnichannel operations, inventory synchronization, order management, customer data unification, and reporting.' },
+    { name: 'Healthcare', description: 'Secure scheduling, referral workflows, operational systems, and governed handling of sensitive information.' },
+    { name: 'Logistics & Transportation', description: 'Dispatch optimization, fleet visibility, inventory coordination, exception management, and operational analytics.' }
   ];
 
   return (
@@ -95,22 +95,21 @@ export default function Home() {
       <section className="hero hero-home">
         <div className="page-width hero-content">
           <div className="hero-copy">
-            <p className="eyebrow">QUANTORULE / IT CONSULTING & TECHNOLOGY DELIVERY</p>
-            <h1>Transform complexity into reliable, dependable systems.</h1>
-            <p className="hero-text">Quantorule partners with growing organizations to navigate complex technology challenges and build systems that drive business results. We deliver strategic consulting, custom software, cloud transformation, and managed operations grounded in your industry and operating reality.</p>
+            <p className="eyebrow">Technology consulting & software engineering</p>
+            <h1>Build technology that moves your business forward.</h1>
+            <p className="hero-text">Quantorule helps organizations modernize systems, engineer secure applications, and use cloud and data capabilities with confidence. Our teams combine software expertise with practical business judgment to deliver work that lasts.</p>
             <div className="hero-actions">
-              <Link className="button button-primary" href="/contact">Discuss a project</Link>
-              <Link className="button button-outline" href="/services">Explore our services</Link>
+              <Link className="button button-primary" href="/services">Explore Our Services</Link>
+              <Link className="button button-outline" href="/contact">Contact Us</Link>
             </div>
           </div>
-          <div className="hero-dashboard" aria-label="Quantorule technology services overview">
-            <div className="dashboard-topline"><span>OPERATING PICTURE</span><span className="status-dot">● CONNECTED</span></div>
-            <div className="dashboard-main">
-              <div className="dashboard-orbit"><span className="orbit-line orbit-line-one" /><span className="orbit-line orbit-line-two" /><span className="orbit-core">Q</span><span className="orbit-label orbit-cloud">CLOUD</span><span className="orbit-label orbit-data">DATA</span><span className="orbit-label orbit-secure">SECURE</span></div>
-              <div className="dashboard-summary"><span className="summary-label">FOCUS AREAS</span><strong>Clear decisions.<br />Reliable systems.</strong><p>Technology planning and delivery for the work your business actually does.</p></div>
-            </div>
-            <div className="dashboard-footer"><span>ARCHITECTURE</span><span>DELIVERY</span><span>SUPPORT</span></div>
-          </div>
+          <figure className="hero-visual">
+            <img
+              src="https://images.unsplash.com/photo-1497366754035-f200968a6e72?auto=format&fit=crop&w=1200&q=85"
+              alt="Modern technology consulting workplace"
+            />
+            <figcaption>Strategy, engineering, and delivery aligned around your business.</figcaption>
+          </figure>
         </div>
       </section>
 

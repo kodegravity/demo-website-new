@@ -37,6 +37,7 @@ export default function Footer() {
             <li><Link href="/about">About Us</Link></li>
             <li><Link href="/industries">Industries</Link></li>
             <li><Link href="/how-we-work">How We Work</Link></li>
+            <li><Link href="/careers">Careers</Link></li>
             <li><Link href="/contact">Contact</Link></li>
           </ul>
         </div>
@@ -47,14 +48,15 @@ export default function Footer() {
             <li><Link href="/contact">Get in Touch</Link></li>
             <li><a href="mailto:info@quantorule.com">Send Email</a></li>
             <li><a href="tel:+16477955623">Call Us</a></li>
-            <li><Link href="/how-we-work">Learn Our Process</Link></li>
+            <li><Link href="/privacy">Privacy Policy</Link></li>
+            <li><Link href="/terms">Terms and Conditions</Link></li>
           </ul>
         </div>
       </div>
 
       <div className="footer-bottom page-width">
-        <p>&copy; 2026 Quantorule. All rights reserved.</p>
-        <p>Building reliable digital systems for growing businesses.</p>
+        <p>&copy; {new Date().getFullYear()} Quantorule. All rights reserved.</p>
+        <p>Quantorule is a subsidiary of Codeqube Inc, operating under its own brand identity.</p>
       </div>
     </footer>
   );

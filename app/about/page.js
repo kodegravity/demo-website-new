@@ -21,7 +21,20 @@ export default function About() {
       <section className="section">
         <div className="page-width">
           <div style={{ maxWidth: '800px', marginBottom: '48px' }}>
-            <h2 style={{ marginBottom: '24px' }}>Our Mission</h2>
+            <h2 style={{ marginBottom: '24px' }}>Who We Are</h2>
+            <p style={{ fontSize: '16px', color: '#60727d', lineHeight: '1.7', marginBottom: '16px' }}>
+              QuantoRule is a technology consulting company specializing in software engineering, cloud solutions, and digital transformation.
+            </p>
+            <p style={{ fontSize: '16px', color: '#60727d', lineHeight: '1.7', marginBottom: '16px' }}>
+              QuantoRule is a subsidiary of Codeqube Inc, operating under its own brand identity and delivering innovative technology and software consulting solutions.
+            </p>
+
+            <h2 style={{ marginBottom: '16px', marginTop: '32px' }}>Corporate Structure</h2>
+            <p style={{ fontSize: '16px', color: '#60727d', lineHeight: '1.7', marginBottom: '16px' }}>
+              Quantorule operates as the technology consulting and software engineering brand of Codeqube Inc. This structure keeps the company identity and client-facing services distinct while maintaining a shared legal entity.
+            </p>
+
+            <h2 style={{ marginBottom: '24px', marginTop: '32px' }}>Our Mission</h2>
             <p style={{ fontSize: '16px', color: '#60727d', lineHeight: '1.7', marginBottom: '16px' }}>
               At Quantorule, we believe technology should enable better business outcomes—not create complexity or burden. Our mission is to partner with growing organizations to navigate technology challenges, make strategic decisions with confidence, and build systems that are secure, maintainable, and aligned with your operating model.
             </p>
@@ -126,7 +139,7 @@ export default function About() {
             </div>
             <div>
               <h3 style={{ marginBottom: '16px' }}>Address</h3>
-              <p style={{ color: '#60727d' }}>10 Four Seasons Pl<br />Etobicoke, ON M9B 6H7</p>
+              <p style={{ color: '#60727d' }}>DBA (Doing Business As): Codeqube Inc.<br />10 Four Seasons Pl<br />Etobicoke, ON M9B 6H7</p>
             </div>
             <div>
               <h3 style={{ marginBottom: '16px' }}>Let's Talk</h3>

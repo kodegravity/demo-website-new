@@ -106,6 +106,7 @@ export default function Navbar() {
           <Link href="/engagements" onClick={closeMenus}>Engagements</Link>
           <Link href="/industries" onClick={closeMenus}>Industries</Link>
           <Link href="/about" onClick={closeMenus}>Our Company</Link>
+          <Link href="/careers" onClick={closeMenus}>Careers</Link>
           <Link href="/contact" onClick={closeMenus}>Contact</Link>
         </div>
 
